@@ -1,1 +1,1 @@
-Welcome to the vbox_doc wiki!
+本Wiki仅供文档维护者参考。
