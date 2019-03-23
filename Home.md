@@ -21,10 +21,18 @@ sphinx是Python的一个第三方模块。对于初入门Python的用户，建�
    pip install -r requirements.txt
    ~~~
    
-4. 编译生成网页版文档
+3. 编译生成网页版文档
    ~~~
    $ make html
    $ firefox build/html/index.html&
+   ~~~
+
+4. 安装TeXLive 2016（<http://blog.seisman.info/texlive-install>）
+
+5. 编译生成PDF版文档
+   ~~~
+   $ make latexpdf
+   $ evince build/latex/GMT_docs.pdf&
    ~~~
 
 参考: [GMT_docs](https://github.com/gmt-china/GMT_docs/wiki)
