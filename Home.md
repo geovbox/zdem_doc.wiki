@@ -32,7 +32,7 @@ sphinx是Python的一个第三方模块。对于初入门Python的用户，建�
 5. 编译生成PDF版文档
    ~~~
    $ make latexpdf
-   $ evince build/latex/GMT_docs.pdf&
+   $ evince build/latex/vbox_doc.pdf&
    ~~~
 
 参考: [GMT_docs](https://github.com/gmt-china/GMT_docs/wiki)
